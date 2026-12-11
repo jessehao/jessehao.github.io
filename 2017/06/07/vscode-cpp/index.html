@@ -104,14 +104,14 @@
 <meta property="og:site_name" content="Zeriodical">
 <meta property="og:description" content="文章框架   前言LOX(Lightweight Open-source Xplatform)是我正在编写的一个全新文集，意思就如其名：轻量级-开源-跨平台。就是这个系列中的文章和例程都符合轻量级(Lightweight)、开源(Open-Source)、跨平台(Cross-Platform)。嗯，我这人吧，就好起一些新的名词。本篇作为LOX系列的第一篇，也向你展示了一个最简单的LOX项目。如果想">
 <meta property="og:locale" content="Zh-cn">
-<meta property="og:image" content="/images/posts/vscode-cpp/01-mindmap.png">
+<meta property="og:image" content="/images/posts/vscode-cpp/01-article-mindmap.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/02-mingw-setup.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/03-open-with-code.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/04-new-file-button.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/05-configure-build-task.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/06-active-file.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/07-breakpoint.png">
-<meta property="og:image" content="/images/posts/vscode-cpp/08-debugging-screenshot.png">
+<meta property="og:image" content="/images/posts/vscode-cpp/08-single-file-debug-session.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/09-directory-structure.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/10-build-button.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/11-build-settings.png">
@@ -119,15 +119,15 @@
 <meta property="og:image" content="/images/posts/vscode-cpp/13-project-directory-structure.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/14-hidden-debug-button.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/15-debug-button.png">
-<meta property="og:image" content="/images/posts/vscode-cpp/16-completion-screenshot.png">
+<meta property="og:image" content="/images/posts/vscode-cpp/16-cmake-project-debug-session.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/17-algorithm-directory-structure.png">
 <meta property="og:image" content="/images/posts/vscode-cpp/18-output-button.png">
-<meta property="og:image" content="/images/posts/vscode-cpp/19-terminal.png">
+<meta property="og:image" content="/images/posts/vscode-cpp/19-integrated-terminal.png">
 <meta property="og:updated_time" content="2019-03-01T06:52:29.634Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="LOX: 利用VSCode进行C&#x2F;C++开发">
 <meta name="twitter:description" content="文章框架   前言LOX(Lightweight Open-source Xplatform)是我正在编写的一个全新文集，意思就如其名：轻量级-开源-跨平台。就是这个系列中的文章和例程都符合轻量级(Lightweight)、开源(Open-Source)、跨平台(Cross-Platform)。嗯，我这人吧，就好起一些新的名词。本篇作为LOX系列的第一篇，也向你展示了一个最简单的LOX项目。如果想">
-<meta name="twitter:image" content="/images/posts/vscode-cpp/01-mindmap.png">
+<meta name="twitter:image" content="/images/posts/vscode-cpp/01-article-mindmap.png">
 
 
 
@@ -459,7 +459,7 @@
       
 
       
-        <h1 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h1><p><img src="/images/posts/vscode-cpp/01-mindmap.png" alt="脑图"></p>
+        <h1 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h1><p><img src="/images/posts/vscode-cpp/01-article-mindmap.png" alt="脑图"></p>
 <hr>
 <hr>
 <h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p><strong>LOX</strong>(Lightweight Open-source Xplatform)是我正在编写的一个全新文集，意思就如其名：<strong>轻量级-开源-跨平台</strong>。就是这个系列中的文章和例程都符合轻量级(Lightweight)、开源(Open-Source)、跨平台(Cross-Platform)。嗯，我这人吧，就好起一些新的名词。<br>本篇作为LOX系列的第一篇，也向你展示了一个最简单的LOX项目。如果想看一个稍微复杂一点的LOX项目，可以clone我Github上的一个Repo：<a href="https://github.com/jessehao/2048_CLI_xplat_cpp_cmake">2048 CLI</a>。欢迎来搞~</p>
@@ -553,7 +553,7 @@
 <h5 id="将launch-json改为下述代码"><a href="#将launch-json改为下述代码" class="headerlink" title="将launch.json改为下述代码"></a>将<code>launch.json</code>改为下述代码</h5><figure class="highlight"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line">&#123;</span><br><span class="line">    <span class="attr">"version"</span>: <span class="string">"0.2.0"</span>,</span><br><span class="line">    <span class="attr">"configurations"</span>: [</span><br><span class="line">        &#123;</span><br><span class="line">            "name": "(gdb) Launch",    // 本配置的名称，随便起</span><br><span class="line">            "type": "cppdbg",</span><br><span class="line">            "request": "launch",    // 如果调试的类型为附加进程，需将这里改为attach</span><br><span class="line">            "program": "$&#123;fileDirname&#125;/$&#123;fileBasenameNoExtension&#125;.out",    // 要调试的程序路径</span><br><span class="line">            "stopAtEntry": false,    // 是否在起点处停顿</span><br><span class="line">            "cwd": "$&#123;workspaceRoot&#125;",</span><br><span class="line">            "externalConsole": true,    // 在外部控制台运行。若为false，则运行在VSCode自带的控制台中</span><br><span class="line">            "linux": &#123;    // Linux 系统下的配置</span><br><span class="line">                "MIMode": "gdb"</span><br><span class="line">            &#125;,</span><br><span class="line">            "osx": &#123;    // OS X系统下的配置</span><br><span class="line">                "MIMode": "lldb"</span><br><span class="line">            &#125;,</span><br><span class="line">            "windows": &#123;    // Windows 系统下的配置</span><br><span class="line">                "MIMode": "gdb",</span><br><span class="line">                "miDebuggerPath": "gdb.exe"</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">    ]</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <p>Windows默认是没有gdb或lldb的，所以我们需要安装MinGW中的gdb，并在这里设置gdb的路径。只写程序名是因为设置了环境变量。<br>完成<code>launch.json</code>的配置并切换到源代码编辑页之后</p>
 <h5 id="再一次：F5"><a href="#再一次：F5" class="headerlink" title="再一次：F5"></a>再一次：<code>F5</code></h5><p><img src="/images/posts/vscode-cpp/07-breakpoint.png" alt="打上断点"></p>
-<p><img src="/images/posts/vscode-cpp/08-debugging-screenshot.png" alt="合影留念"></p>
+<p><img src="/images/posts/vscode-cpp/08-single-file-debug-session.png" alt="合影留念"></p>
 <hr>
 <hr>
 <h1 id="多源文件"><a href="#多源文件" class="headerlink" title="多源文件"></a>多源文件</h1><p>什么！你不满足于单源文件开发？！来来来，我给你看个宝贝。</p>
@@ -638,7 +638,7 @@
 <h4 id="Start-Debugging"><a href="#Start-Debugging" class="headerlink" title="Start Debugging"></a>Start Debugging</h4><p><img src="/images/posts/vscode-cpp/14-hidden-debug-button.png" alt="藏起来的Debug按钮"></p>
 <p>刚Build完你可能看不到这两个按钮：<br><img src="/images/posts/vscode-cpp/15-debug-button.png" alt="调试按钮"><br>其实他们藏起来了… 这应该是个Bug，我已经反馈给作者了。</p>
 <p>重启VSCode后他们就会出现，或者直接点那两个藏起来的按钮（还有这种操作？！）：<strong>先点右边选择调试目标</strong>，再点左边开始调试。</p>
-<h4 id="合影留念"><a href="#合影留念" class="headerlink" title="合影留念"></a>合影留念</h4><p><img src="/images/posts/vscode-cpp/16-completion-screenshot.png" alt="完结撒花"></p>
+<h4 id="合影留念"><a href="#合影留念" class="headerlink" title="合影留念"></a>合影留念</h4><p><img src="/images/posts/vscode-cpp/16-cmake-project-debug-session.png" alt="完结撒花"></p>
 <hr>
 <hr>
 <h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p>Code Everywhere, Build Everywhere.<br>这样的搭配是不是很爽呢？除了MinGW是Windows特有的矫情外。其余的在任何平台都是一样的。虽说现在VSCode和上面的大部分插件都运行的不太稳定，但是我还是很喜欢这种组合进行跨平台的轻量级开发的。</p>
@@ -655,7 +655,7 @@
 </li>
 </ul>
 <p><img src="/images/posts/vscode-cpp/18-output-button.png" alt="输出按钮"></p>
-<p><img src="/images/posts/vscode-cpp/19-terminal.png" alt="终端"><br>键入：<code>cmake .</code>会生成系统对应的项目（如果你是Windows并安装了Visual Studio，他就会生成VS项目）。<br>若想生成<code>MinGW Makefiles</code>则键入<code>cmake -G &quot;MinGW Makefiles&quot; .</code>（注意区分大小写），之后会为你生成makefiles，然后再键入<code>make</code>（若没制作前面所提到的<code>mingw32-make.exe</code>的名为<code>make.exe</code>的副本，则键入<code>mingw32-make</code>），最终生成可执行文件。</p>
+<p><img src="/images/posts/vscode-cpp/19-integrated-terminal.png" alt="终端"><br>键入：<code>cmake .</code>会生成系统对应的项目（如果你是Windows并安装了Visual Studio，他就会生成VS项目）。<br>若想生成<code>MinGW Makefiles</code>则键入<code>cmake -G &quot;MinGW Makefiles&quot; .</code>（注意区分大小写），之后会为你生成makefiles，然后再键入<code>make</code>（若没制作前面所提到的<code>mingw32-make.exe</code>的名为<code>make.exe</code>的副本，则键入<code>mingw32-make</code>），最终生成可执行文件。</p>
 <h1 id="参考"><a href="#参考" class="headerlink" title="参考"></a>参考</h1><ul>
 <li><a href="https://code.visualstudio.com/docs/languages/cpp" target="_blank" rel="noopener">Doc: C/C++ for VS Code (Preview)</a></li>
 <li><a href="http://www.hahack.com/codes/cmake/" target="_blank" rel="noopener">CMake 入门实战</a></li>

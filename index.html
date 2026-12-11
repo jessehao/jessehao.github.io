@@ -635,7 +635,7 @@
       
         
           
-            <p><img src="/images/posts/beginning-of-objc-memory-management/01-outline.png" alt="文章框架"></p>
+            <p><img src="/images/posts/beginning-of-objc-memory-management/01-article-outline.png" alt="文章框架"></p>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p> 呀！！再也不三心二意了，从今往后专心搞iOS！嗯！<br>从大一开始就嚷嚷对iOS热爱的很，结果呢，就毕设写了个垃圾，咦！<br>所以现在起，iOS就是我的主线了！先写这篇垃圾文章壮壮气势！</p>
 <p>本篇内容非常浅显的谈谈Objective-C中的内存管理，适合那些会写点简单的App但从未认真对待过内存管理的初级iOS工程师阅读，在整个内存管理的艺术之路上入个门。</p>
 <hr>
@@ -881,7 +881,7 @@
       
         
           
-            <h1 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h1><p><img src="/images/posts/vscode-cpp/01-mindmap.png" alt="脑图"></p>
+            <h1 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h1><p><img src="/images/posts/vscode-cpp/01-article-mindmap.png" alt="脑图"></p>
 <hr>
 <hr>
 <h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p><strong>LOX</strong>(Lightweight Open-source Xplatform)是我正在编写的一个全新文集，意思就如其名：<strong>轻量级-开源-跨平台</strong>。就是这个系列中的文章和例程都符合轻量级(Lightweight)、开源(Open-Source)、跨平台(Cross-Platform)。嗯，我这人吧，就好起一些新的名词。<br>本篇作为LOX系列的第一篇，也向你展示了一个最简单的LOX项目。如果想看一个稍微复杂一点的LOX项目，可以clone我Github上的一个Repo：<a href="https://github.com/jessehao/2048_CLI_xplat_cpp_cmake">2048 CLI</a>。欢迎来搞~</p>
@@ -975,7 +975,7 @@
 <h5 id="将launch-json改为下述代码"><a href="#将launch-json改为下述代码" class="headerlink" title="将launch.json改为下述代码"></a>将<code>launch.json</code>改为下述代码</h5><figure class="highlight"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line">&#123;</span><br><span class="line">    <span class="attr">"version"</span>: <span class="string">"0.2.0"</span>,</span><br><span class="line">    <span class="attr">"configurations"</span>: [</span><br><span class="line">        &#123;</span><br><span class="line">            "name": "(gdb) Launch",    // 本配置的名称，随便起</span><br><span class="line">            "type": "cppdbg",</span><br><span class="line">            "request": "launch",    // 如果调试的类型为附加进程，需将这里改为attach</span><br><span class="line">            "program": "$&#123;fileDirname&#125;/$&#123;fileBasenameNoExtension&#125;.out",    // 要调试的程序路径</span><br><span class="line">            "stopAtEntry": false,    // 是否在起点处停顿</span><br><span class="line">            "cwd": "$&#123;workspaceRoot&#125;",</span><br><span class="line">            "externalConsole": true,    // 在外部控制台运行。若为false，则运行在VSCode自带的控制台中</span><br><span class="line">            "linux": &#123;    // Linux 系统下的配置</span><br><span class="line">                "MIMode": "gdb"</span><br><span class="line">            &#125;,</span><br><span class="line">            "osx": &#123;    // OS X系统下的配置</span><br><span class="line">                "MIMode": "lldb"</span><br><span class="line">            &#125;,</span><br><span class="line">            "windows": &#123;    // Windows 系统下的配置</span><br><span class="line">                "MIMode": "gdb",</span><br><span class="line">                "miDebuggerPath": "gdb.exe"</span><br><span class="line">            &#125;</span><br><span class="line">        &#125;</span><br><span class="line">    ]</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <p>Windows默认是没有gdb或lldb的，所以我们需要安装MinGW中的gdb，并在这里设置gdb的路径。只写程序名是因为设置了环境变量。<br>完成<code>launch.json</code>的配置并切换到源代码编辑页之后</p>
 <h5 id="再一次：F5"><a href="#再一次：F5" class="headerlink" title="再一次：F5"></a>再一次：<code>F5</code></h5><p><img src="/images/posts/vscode-cpp/07-breakpoint.png" alt="打上断点"></p>
-<p><img src="/images/posts/vscode-cpp/08-debugging-screenshot.png" alt="合影留念"></p>
+<p><img src="/images/posts/vscode-cpp/08-single-file-debug-session.png" alt="合影留念"></p>
 <hr>
 <hr>
 <h1 id="多源文件"><a href="#多源文件" class="headerlink" title="多源文件"></a>多源文件</h1><p>什么！你不满足于单源文件开发？！来来来，我给你看个宝贝。</p>
@@ -1060,7 +1060,7 @@
 <h4 id="Start-Debugging"><a href="#Start-Debugging" class="headerlink" title="Start Debugging"></a>Start Debugging</h4><p><img src="/images/posts/vscode-cpp/14-hidden-debug-button.png" alt="藏起来的Debug按钮"></p>
 <p>刚Build完你可能看不到这两个按钮：<br><img src="/images/posts/vscode-cpp/15-debug-button.png" alt="调试按钮"><br>其实他们藏起来了… 这应该是个Bug，我已经反馈给作者了。</p>
 <p>重启VSCode后他们就会出现，或者直接点那两个藏起来的按钮（还有这种操作？！）：<strong>先点右边选择调试目标</strong>，再点左边开始调试。</p>
-<h4 id="合影留念"><a href="#合影留念" class="headerlink" title="合影留念"></a>合影留念</h4><p><img src="/images/posts/vscode-cpp/16-completion-screenshot.png" alt="完结撒花"></p>
+<h4 id="合影留念"><a href="#合影留念" class="headerlink" title="合影留念"></a>合影留念</h4><p><img src="/images/posts/vscode-cpp/16-cmake-project-debug-session.png" alt="完结撒花"></p>
 <hr>
 <hr>
 <h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p>Code Everywhere, Build Everywhere.<br>这样的搭配是不是很爽呢？除了MinGW是Windows特有的矫情外。其余的在任何平台都是一样的。虽说现在VSCode和上面的大部分插件都运行的不太稳定，但是我还是很喜欢这种组合进行跨平台的轻量级开发的。</p>
@@ -1077,7 +1077,7 @@
 </li>
 </ul>
 <p><img src="/images/posts/vscode-cpp/18-output-button.png" alt="输出按钮"></p>
-<p><img src="/images/posts/vscode-cpp/19-terminal.png" alt="终端"><br>键入：<code>cmake .</code>会生成系统对应的项目（如果你是Windows并安装了Visual Studio，他就会生成VS项目）。<br>若想生成<code>MinGW Makefiles</code>则键入<code>cmake -G &quot;MinGW Makefiles&quot; .</code>（注意区分大小写），之后会为你生成makefiles，然后再键入<code>make</code>（若没制作前面所提到的<code>mingw32-make.exe</code>的名为<code>make.exe</code>的副本，则键入<code>mingw32-make</code>），最终生成可执行文件。</p>
+<p><img src="/images/posts/vscode-cpp/19-integrated-terminal.png" alt="终端"><br>键入：<code>cmake .</code>会生成系统对应的项目（如果你是Windows并安装了Visual Studio，他就会生成VS项目）。<br>若想生成<code>MinGW Makefiles</code>则键入<code>cmake -G &quot;MinGW Makefiles&quot; .</code>（注意区分大小写），之后会为你生成makefiles，然后再键入<code>make</code>（若没制作前面所提到的<code>mingw32-make.exe</code>的名为<code>make.exe</code>的副本，则键入<code>mingw32-make</code>），最终生成可执行文件。</p>
 <h1 id="参考"><a href="#参考" class="headerlink" title="参考"></a>参考</h1><ul>
 <li><a href="https://code.visualstudio.com/docs/languages/cpp" target="_blank" rel="noopener">Doc: C/C++ for VS Code (Preview)</a></li>
 <li><a href="http://www.hahack.com/codes/cmake/" target="_blank" rel="noopener">CMake 入门实战</a></li>
@@ -1254,7 +1254,7 @@
       
         
           
-            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-IOT-ESP8266/01-outline.png" alt="文章框架"></p>
+            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-IOT-ESP8266/01-article-outline.png" alt="文章框架"></p>
 <hr>
 <hr>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>扯单一周目BOSS出现！请速速讨伐！<br>ESP8266是我第一个，也是唯一一个接触过的无线网络模块，我非常喜欢！大部分网上的教程都是ARM架构单片机配用ESP8266。我比较抠门，给大家上51版的。<br>我记得当时和老板承诺可以做成无线通信的时候我也不是很确定，心里一直打鼓。好在最后做出来了，很有成就感！所以今天的代码案例是我把我之前在公司写的项目代码简化之后分享给大家的。虽然结构有点恶心，但应该还是入得了眼的。<br>如果有没看懂的地方，大家评论区告诉我。</p>
@@ -1384,7 +1384,7 @@
 <p>为什么叫反接，我一般管RXD对TXD叫正接。嗯…<br><img src="/images/posts/scm-practice-IOT-ESP8266/08-wiring-diagram.png" alt="接线图"><br>强势秀一波画工！<br>我觉得应该可以看得懂吧，ESP8266的引脚说明请看前面的引脚图。看<strong>红色号码</strong>对应接线，其中4、5、6号引脚不用。</p>
 </li>
 </ul>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/09-hardware-photo.png" alt="实物图"><br>这个图就很难看出线是怎么连的了，所以你要忍受我丑陋的画工。</p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/09-esp8266-wiring-photo.png" alt="实物图"><br>这个图就很难看出线是怎么连的了，所以你要忍受我丑陋的画工。</p>
 <ul>
 <li><strong>接入网络</strong><br>打开串口调试助手，调好参数<br><img src="/images/posts/scm-practice-IOT-ESP8266/10-serial-assistant-settings.png" alt="串口调试助手，设置参数"><br>其中串口号你连的哪个串口就设置哪个串口号，我是连的COM3。<br>另一个要注意的就是波特率要115200（ESP-01的默认波特率，也可以统一改为9600）。<br>打开串口后，给开发板上电。你的串口调试助手会有信息出来（文本显示，不要十六进制显示）。</li>
 </ul>
@@ -1469,8 +1469,8 @@
 <hr>
 <h2 id="效果"><a href="#效果" class="headerlink" title="效果"></a>效果</h2><p>开始前请确定在同一个网络下，并且服务端已开启。</p>
 <p><img src="/images/posts/scm-practice-IOT-ESP8266/15-initialization-animation.gif" alt="初始化效果"><br>我只是把单片机连到移动电源上了。</p>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/16-server.png" alt="服务端"><br>为了能让1602第一行显示<code>Hello</code>，第二行显示<code>World</code>，中间可以留了11个空格。</p>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/17-client.png" alt="客户端"></p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/16-network-assistant-server.png" alt="服务端"><br>为了能让1602第一行显示<code>Hello</code>，第二行显示<code>World</code>，中间可以留了11个空格。</p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/17-lcd-hello-world.png" alt="客户端"></p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>猴！到这里这个程序就算完成了。这个比那些用手机控制开关灯要复杂一些。所以你只要掌握了这个例子，那些都不在话下了。<br>扯单一周目BOSS正式刷完，这个系列的文章将会暂告一段落，因为接下来笔者又要去考试了，还有什么噼里啪啦科三学车，烦。消失一小阵子后我会再次诈尸的！</p>
 <p>恭喜你获得一周目BOSS神装：物联网神技！</p>
@@ -1646,7 +1646,7 @@
       
         
           
-            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-serial-port-communication-with-computer/01-outline.png" alt="文章框架"></p>
+            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-serial-port-communication-with-computer/01-article-outline.png" alt="文章框架"></p>
 <hr>
 <hr>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>猴！今儿扯串口，相对于并行——一口气全把数据扔过去，串行显得更加稳重——一位一位来。<br>串行就是这样，只需要一条数据线（全双工和同步串行时两条），一位一位的传过去。为了让大家在直到你是在给我传数据而不是外面的噪音或者是胡说八道，所以串行数据的各位要组装帧（看正文中的<strong>帧格式</strong>）。乍一看，这种方式跟并行比肯定慢的一腿。但实际上，多亏了它的稳定性，可以在波特率极高的情况下依然保持稳定，这是并行所办不到的（传的快了或距离远了就张牙舞爪了），所以发展到现在，串口已经把并口甩走几条街啦。</p>
@@ -1948,7 +1948,7 @@
 </tr>
 </tbody>
 </table>
-<h4 id="电路"><a href="#电路" class="headerlink" title="电路"></a>电路</h4><p><img src="/images/posts/scm-practice-serial-port-communication-with-computer/03-circuit.png" alt="电路"></p>
+<h4 id="电路"><a href="#电路" class="headerlink" title="电路"></a>电路</h4><p><img src="/images/posts/scm-practice-serial-port-communication-with-computer/03-serial-circuit.png" alt="电路"></p>
 <p>注意，这里面我没有放转换电平转换芯片（MAX232），只有在Proteus里可以这么干，现实中焊板子还是要做电平转换的，这里这个软件给简化了。</p>
 <p><strong>COMPIM</strong><br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/04-compim.png" alt="COMPIM"><br>乃虚拟9Pin串口，模拟前记得要设置参数。<br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/05-compim-parameter-settings.png" alt="参数设置"><br>注意，波特率要设置虚拟波特率那个，物理波特率在本例中没用。</p>
 <p><strong>虚拟终端</strong><br>右下角那个东西是虚拟终端（Virtual Terminal），他可以直接截获串口传来的消息然后显示出来。很方便做这方面调试时使用。<br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/06-virtual-terminal.png" alt="Virtual Terminal"></p>
@@ -1956,9 +1956,9 @@
 <p>如果在调试的时候不小心把它的终端窗口关了，再次打开路径：<code>菜单</code> → <code>debug</code> - <code>virtual terminal</code>，注意是在启动调试的情况下。</p>
 <h4 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h4><figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="meta-keyword">include</span> <span class="meta-string">&lt;reg52.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="meta-keyword">define</span> uchar unsigned char</span></span><br><span class="line"><span class="meta">#<span class="meta-keyword">define</span> uint unsigned int</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">char</span> a;  <span class="comment">//用于从缓冲区中接收数据，虽然在此例中显得有点多此一举，但最好还是把东西放到自家变量中放心。</span></span><br><span class="line"></span><br><span class="line"><span class="comment">//初始化函数</span></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">init</span><span class="params">()</span></span>&#123;</span><br><span class="line">	a = <span class="number">0</span>;</span><br><span class="line"></span><br><span class="line">    <span class="comment">//定时器初始化</span></span><br><span class="line">	TMOD = <span class="number">0x20</span>;  <span class="comment">//定时器1的方式2</span></span><br><span class="line">	TH1 = <span class="number">0xfd</span>;</span><br><span class="line">	TL1 = <span class="number">0xfd</span>;</span><br><span class="line">	TR1 = <span class="number">1</span>;</span><br><span class="line">	</span><br><span class="line">    <span class="comment">//串口初始化，方式1</span></span><br><span class="line">	SM0 = <span class="number">0</span>;</span><br><span class="line">	SM1 = <span class="number">1</span>;</span><br><span class="line">	REN = <span class="number">1</span>;  <span class="comment">//允许接收</span></span><br><span class="line">	</span><br><span class="line">	EA = <span class="number">1</span>;  <span class="comment">//中断总闸·开！</span></span><br><span class="line">	ES = <span class="number">1</span>;  <span class="comment">//串口中断·开！</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">main</span><span class="params">()</span> </span>&#123;</span><br><span class="line">	init();</span><br><span class="line">	<span class="keyword">while</span>(<span class="number">1</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">com</span><span class="params">()</span> interrupt 4</span>&#123;</span><br><span class="line">	a = SBUF; <span class="comment">//SBUF为串口接收缓冲区</span></span><br><span class="line">	<span class="keyword">while</span>(!RI);  <span class="comment">//判断接收是否完毕</span></span><br><span class="line">	<span class="keyword">if</span>(a == <span class="number">0x61</span>)  <span class="comment">//如果是'a'，亮灯</span></span><br><span class="line">		P0 = <span class="number">0</span>;</span><br><span class="line">	RI = <span class="number">0</span>;  <span class="comment">//准备下一次接收</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <h4 id="效果"><a href="#效果" class="headerlink" title="效果"></a>效果</h4><ul>
-<li><p><strong>发送<code>c</code></strong><br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/07-serial-assistant-sending.png" alt="调试助手发送数据"><br>注意这里串口调试助手中的通讯设置那一块，要和Proteus中COMPIM元件保持一致。<br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/08-proteus-result-1.png" alt="Proteus"><br>可以看出发送<code>c</code>后，端口正确收到了<code>c</code>，但并没有亮灯。</p>
+<li><p><strong>发送<code>c</code></strong><br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/07-serial-assistant-sending.png" alt="调试助手发送数据"><br>注意这里串口调试助手中的通讯设置那一块，要和Proteus中COMPIM元件保持一致。<br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/08-received-c-led-off.png" alt="Proteus"><br>可以看出发送<code>c</code>后，端口正确收到了<code>c</code>，但并没有亮灯。</p>
 </li>
-<li><p><strong>发送<code>a</code></strong><br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/09-proteus-result-2.png" alt="Proteus"><br>收到<code>a</code>后，亮灯。</p>
+<li><p><strong>发送<code>a</code></strong><br><img src="/images/posts/scm-practice-serial-port-communication-with-computer/09-received-a-led-on.png" alt="Proteus"><br>收到<code>a</code>后，亮灯。</p>
 </li>
 </ul>
 <hr>
@@ -2135,7 +2135,7 @@
       
         
           
-            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-LCD1602/01-outline.jpg" alt="文章框架"></p>
+            <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-LCD1602/01-article-outline.jpg" alt="文章框架"></p>
 <hr>
 <hr>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>好吧，最终我还是决定把LCD和串口通信分开写。</p>
@@ -2332,7 +2332,7 @@
 <h2 id="实例"><a href="#实例" class="headerlink" title="实例"></a>实例</h2><h4 id="界内显示"><a href="#界内显示" class="headerlink" title="界内显示"></a>界内显示</h4><ul>
 <li><strong>电路</strong></li>
 </ul>
-<p><img src="/images/posts/scm-practice-LCD1602/02-circuit.png" alt="电路"></p>
+<p><img src="/images/posts/scm-practice-LCD1602/02-lcd1602-circuit.png" alt="电路"></p>
 <p>在Proteus里，1602就是<code>LM016L</code>，除了没有背光灯电源外用法一致(<code>VEE</code>是对比度调节，本例不用)。<br><code>RP1</code>为上拉电阻，用于提高电压。由于这款单片机的P0引脚组的电压低于5V，所以需要上拉至5V，达到TTL的标准。<br>那个圆形的刻着<code>Volts</code>字样的东西是电压表，连接两个没被上拉电压的P0引脚，具体数值看后面的演示图。</p>
 <ul>
 <li><strong>代码</strong></li>
@@ -2547,7 +2547,7 @@
 </ul>
 <p><strong>演示</strong><br>你看了BCD可能还清楚要怎么给它数据，但共阳共阴的哪知道它哪个接线对应哪个LED啊？<br>好，我给你图，有点丑别太在意：<br><img src="/images/posts/scm-practice-timer-and-LED/06-segment-pin-led-diagram.png" alt="接线与其对应的LED示意图"><br>解释一下哈，这是我用平板画的，圈里面的数字对应的就是上面<strong>分类</strong>中共阳和共阴数码管左侧接线从上到下的次序。旁边的八位二进制数字是代表哪一位控制哪一个LED（第八位没用。共阳0亮1灭，共阴0灭1亮）。<br>下面用Proteus + Keil（若不会使用详见：《<a href="http://www.jianshu.com/p/88dfc09e7403" target="_blank" rel="noopener">51单片机实战：Proteus、Keil入门及点亮一个虚拟LED</a>》）做一个小程序给大家演示一下三者的区别。</p>
 <ul>
-<li><p>电路<br><img src="/images/posts/scm-practice-timer-and-LED/07-circuit.png" alt="电路"><br>其中左侧的是BCD（Proteus模拟元件：7SEG-BCD），右上为共阳（Proteus模拟元件：7SEG-COM-ANODE），右下为共阴（这个是不带共阴接线的，接起来比较简单，带接线的接起来有点麻烦，但原理一样。Proteus模拟元件：7SEG-DIGITAL）。</p>
+<li><p>电路<br><img src="/images/posts/scm-practice-timer-and-LED/07-bcd-anode-cathode-circuit.png" alt="电路"><br>其中左侧的是BCD（Proteus模拟元件：7SEG-BCD），右上为共阳（Proteus模拟元件：7SEG-COM-ANODE），右下为共阴（这个是不带共阴接线的，接起来比较简单，带接线的接起来有点麻烦，但原理一样。Proteus模拟元件：7SEG-DIGITAL）。</p>
 </li>
 <li><p>代码</p>
 </li>
@@ -2555,7 +2555,7 @@
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="meta-keyword">include</span> <span class="meta-string">&lt;reg52.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="meta-keyword">define</span> VALUE 0x04	<span class="comment">//对应的二进制为：0000 0100</span></span></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">main</span><span class="params">()</span> </span>&#123;</span><br><span class="line">	P0 = VALUE;		<span class="comment">//连接电路中的共阳数码管</span></span><br><span class="line">	P1 = VALUE;		<span class="comment">//连接电路中的BCD</span></span><br><span class="line">	P2 = VALUE;		<span class="comment">//连接电路中的共阳数码管</span></span><br><span class="line">	<span class="keyword">while</span>(<span class="number">1</span>);		  <span class="comment">//让单片机运行卡在这里，为了一直运行，不然数码管都会灭掉，大家以后写程序也要注意</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <p><code>#define</code>为预编译指令中的宏定义指令，只由编译器解释，译为将文中所有的<code>VALUE</code>替换为<code>0x04</code>。关于其二进制<code>0000 0100</code>可以回头看一下那个丑不拉几的草图。</p>
 <ul>
-<li>效果<br><img src="/images/posts/scm-practice-timer-and-LED/08-result.png" alt="效果"><br>可以看出共阳和共阴都是对LED亮灭的操作，且正好相反。而BCD可以直接解读你给的数字。所以如果我们用共阳或共阴的数码管显示信息，就需要在代码中制作一个编码表。</li>
+<li>效果<br><img src="/images/posts/scm-practice-timer-and-LED/08-three-displays-showing-4.png" alt="效果"><br>可以看出共阳和共阴都是对LED亮灭的操作，且正好相反。而BCD可以直接解读你给的数字。所以如果我们用共阳或共阴的数码管显示信息，就需要在代码中制作一个编码表。</li>
 </ul>
 <h4 id="定时器-计数器"><a href="#定时器-计数器" class="headerlink" title="定时器/计数器"></a>定时器/计数器</h4><p><strong>简介</strong><br>首先，“定时器/计数器”说的是一个东西，因为它既能计时也能计数。其次，它与数码管不一样，不是独立出来的配件，而是存在于单片机内部的一个独立的硬件部分，依赖晶振产生固定的时间间隔，产生了一定量的固定时间间隔后会引发定时器中断（参见：《<a href="http://www.jianshu.com/p/10b2b76571a0" target="_blank" rel="noopener">扯会儿单片机开发：中断</a>》），从而将其产生的时间信息传送给由CPU执行的主程序中。<br><strong>相关寄存器</strong></p>
 <ul>
@@ -2720,7 +2720,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="电路"><a href="#电路" class="headerlink" title="电路"></a>电路</h2><p>这里开始进入今天实践正题，虽说电路和上面知识点的电路是一样的，但要记得把单片机的时钟频率（Clock Frequency）要调成12MHz。<br><img src="/images/posts/scm-practice-timer-and-LED/07-circuit.png" alt="电路"></p>
+<h2 id="电路"><a href="#电路" class="headerlink" title="电路"></a>电路</h2><p>这里开始进入今天实践正题，虽说电路和上面知识点的电路是一样的，但要记得把单片机的时钟频率（Clock Frequency）要调成12MHz。<br><img src="/images/posts/scm-practice-timer-and-LED/07-bcd-anode-cathode-circuit.png" alt="电路"></p>
 <hr>
 <h2 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h2><p>代码部分我分为两个部分，一个是自定义的关于数码管编码表的头文件<code>7seg.h</code>，另一个是主程序源代码文件<code>main.c</code><br><strong>本例要实现的是在12MHz的时钟频率下，每隔一秒数码管显示的数字加一。</strong></p>
 <ul>
@@ -2732,7 +2732,7 @@
 </ul>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="meta-keyword">include</span> <span class="meta-string">&lt;reg52.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="meta-keyword">include</span> <span class="meta-string">&lt;7seg.h&gt;    //包含自定义的编码表头文件</span></span></span><br><span class="line"></span><br><span class="line"><span class="keyword">unsigned</span> <span class="keyword">char</span> THx = (<span class="number">65536</span><span class="number">-50000</span>)/<span class="number">256</span>;    <span class="comment">//存储高八位寄存器初值的临时变量</span></span><br><span class="line"><span class="keyword">unsigned</span> <span class="keyword">char</span> TLx = (<span class="number">65536</span><span class="number">-50000</span>)%<span class="number">256</span>;    <span class="comment">//存储低八位寄存器初值的临时变量</span></span><br><span class="line"><span class="keyword">unsigned</span> <span class="keyword">char</span> counter = <span class="number">0</span>;    <span class="comment">//用于记录产生中断的次数</span></span><br><span class="line"><span class="keyword">unsigned</span> <span class="keyword">char</span> digit = <span class="number">0</span>;      <span class="comment">//用作编码表索引</span></span><br><span class="line"></span><br><span class="line"><span class="comment">//初始化函数：用于初始化各种参数</span></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">init</span><span class="params">()</span> </span>&#123;</span><br><span class="line">	TMOD = <span class="number">0x01</span>;    <span class="comment">//设置定时器0，GATE = 0, C/T = 0 , M1M0 = 01(方式1,16位定时器/计数器)</span></span><br><span class="line"></span><br><span class="line">    <span class="comment">//赋初值</span></span><br><span class="line">	TH0 = THx;</span><br><span class="line">	TL0 = TLx;</span><br><span class="line"></span><br><span class="line">	EA = <span class="number">1</span>;    <span class="comment">//中断总闸·开！</span></span><br><span class="line">	ET0 = <span class="number">1</span>;  <span class="comment">//定时器0中断·开！</span></span><br><span class="line">	TR0 = <span class="number">1</span>;  <span class="comment">//定时器0·运行！</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">//刷新函数：每调用一次就更新一次数码表的显示方式。</span></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">refresh</span><span class="params">()</span></span>&#123;</span><br><span class="line">	counter = <span class="number">0</span>;    <span class="comment">//中断计数器清零</span></span><br><span class="line">	P0 = hexForCommonAnode[digit];    <span class="comment">//根据索引找编码表，将显示方式的二进制位丢给共阳数码管</span></span><br><span class="line">	P2 = hexForCommonCathode[digit];  <span class="comment">//根据索引找编码表，将显示方式的二进制位丢给共阴数码管</span></span><br><span class="line">	P1 = digit;    <span class="comment">//索引就是要显示的那个数字，可直接丢给BCD显示出来</span></span><br><span class="line"></span><br><span class="line">    <span class="comment">//数满后索引（数字）清零</span></span><br><span class="line">	<span class="keyword">if</span>(++digit &gt;= <span class="number">16</span>)</span><br><span class="line">		digit = <span class="number">0</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">//主函数</span></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">main</span><span class="params">()</span> </span>&#123;</span><br><span class="line">	init();     <span class="comment">//初始化</span></span><br><span class="line">	refresh();  <span class="comment">//先把0显示出来</span></span><br><span class="line">	<span class="keyword">while</span>(<span class="number">1</span>);   <span class="comment">//卡住</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">//定时器0的中断函数：由定时器中断自动调用，你只需要写好中断后要怎么处理就好</span></span><br><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">timeInt_T0</span> <span class="params">()</span> interrupt 1 </span>&#123;</span><br><span class="line">    <span class="comment">//每中断一次都要重新赋初值</span></span><br><span class="line">	TH0 = THx;</span><br><span class="line">	TL0 = TLx;</span><br><span class="line"></span><br><span class="line">    <span class="comment">//记够20次中断后，刷新显示</span></span><br><span class="line">	<span class="keyword">if</span>(++counter == <span class="number">20</span>)</span><br><span class="line">		refresh();</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <hr>
-<h2 id="效果"><a href="#效果" class="headerlink" title="效果"></a>效果</h2><p><img src="/images/posts/scm-practice-timer-and-LED/09-result-animation.gif" alt="效果"></p>
+<h2 id="效果"><a href="#效果" class="headerlink" title="效果"></a>效果</h2><p><img src="/images/posts/scm-practice-timer-and-LED/09-timer-seven-segment-simulation.gif" alt="效果"></p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>好了，今天就《扯单》到这里，下次不出意外的话就开始扯串口通信了。如果你对本文有什么感想和意见，欢迎在评论区畅所欲言！关于深度的话，我会慢慢加，不过也是在力所能及的范围内，毕竟只是个软工狗，还请谅解。</p>
 <p>本次实践文中加入了小部分的理论知识介绍和文章框架脑图，不知道大家喜不喜欢，有什么想法就在评论区告诉我。</p>
@@ -3327,7 +3327,7 @@
 <h4 id="编译"><a href="#编译" class="headerlink" title="编译"></a>编译</h4><p>设置好目标生成选项后，点击左上方的<code>Build</code>（如图按钮）。<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/29-build-button.png" alt><br>下方会输出编译信息<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/30-build-output.png" alt="编译输出信息"><br>我们可以从中看到：内部数据<code>data</code>、外部数据<code>xdata</code>、代码量<code>code</code>、编译错误和警告<code>0 Error(s), 0Warning(s)</code>还有编译时间<code>Build Time Elapsed:  00:00:01</code>的信息。<br>总的来说，只要<code>0 Error(s)</code>，就说明编译通过了。</p>
 <h4 id="导入Proteus中的单片机"><a href="#导入Proteus中的单片机" class="headerlink" title="导入Proteus中的单片机"></a>导入Proteus中的单片机</h4><p>生成好的Hex文件在Keil项目目录下的<code>Objects</code>文件夹中。<br>回到Proteus中，右击at89c52(或双击)唤出设置页。<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/31-right-click-mcu.png" alt><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/32-component-edit-dialog.png" alt="元件编辑页"></p>
 <p>点击<code>Program File</code>右侧的浏览按钮，选择刚才编译出来的Hex文件，然后点击<code>确定</code>。</p>
-<h4 id="看看效果"><a href="#看看效果" class="headerlink" title="看看效果"></a>看看效果</h4><p>点击Proteus左下角的‘播放’按钮<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/33-play-button.png" alt="播放按钮"><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/34-simulation-result.png" alt="效果"><br>可以看到，小黄灯被我们点亮了。<br><strong>MISSION COMPLETE!</strong></p>
+<h4 id="看看效果"><a href="#看看效果" class="headerlink" title="看看效果"></a>看看效果</h4><p>点击Proteus左下角的‘播放’按钮<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/33-play-button.png" alt="播放按钮"><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/34-yellow-led-lit.png" alt="效果"><br>可以看到，小黄灯被我们点亮了。<br><strong>MISSION COMPLETE!</strong></p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>我们从一开始的Proteus建项、画电路，到Keil的建项、编码，再到最后的Keil编译、Proteus模拟。<br>这就是模拟电路的单片机开发的一个完整过程了。嗯，看完这篇文章后你也一定也按捺不住要干个痛了吧！那就赶紧去爽♂爽的实践一番吧。</p>
 

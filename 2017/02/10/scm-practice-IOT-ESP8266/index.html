@@ -104,7 +104,7 @@
 <meta property="og:site_name" content="Zeriodical">
 <meta property="og:description" content="文章框架   前言扯单一周目BOSS出现！请速速讨伐！ESP8266是我第一个，也是唯一一个接触过的无线网络模块，我非常喜欢！大部分网上的教程都是ARM架构单片机配用ESP8266。我比较抠门，给大家上51版的。我记得当时和老板承诺可以做成无线通信的时候我也不是很确定，心里一直打鼓。好在最后做出来了，很有成就感！所以今天的代码案例是我把我之前在公司写的项目代码简化之后分享给大家的。虽然结构有点恶心">
 <meta property="og:locale" content="Zh-cn">
-<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/01-outline.png">
+<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/01-article-outline.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/02-qx-mini51-board.jpg">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/03-stc89c52.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/04-power-and-usb-serial.png">
@@ -112,7 +112,7 @@
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/06-esp8266-module.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/07-esp8266-pinout.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/08-wiring-diagram.png">
-<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/09-hardware-photo.png">
+<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/09-esp8266-wiring-photo.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/10-serial-assistant-settings.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/11-network-assistant.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/11-network-assistant.png">
@@ -120,13 +120,13 @@
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/13-timer-initial-value-calculator.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/14-target-settings.png">
 <meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/15-initialization-animation.gif">
-<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/16-server.png">
-<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/17-client.png">
+<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/16-network-assistant-server.png">
+<meta property="og:image" content="/images/posts/scm-practice-IOT-ESP8266/17-lcd-hello-world.png">
 <meta property="og:updated_time" content="2019-03-01T07:26:05.088Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="51单片机实战：物联网初步のESP8266无线网络模块">
 <meta name="twitter:description" content="文章框架   前言扯单一周目BOSS出现！请速速讨伐！ESP8266是我第一个，也是唯一一个接触过的无线网络模块，我非常喜欢！大部分网上的教程都是ARM架构单片机配用ESP8266。我比较抠门，给大家上51版的。我记得当时和老板承诺可以做成无线通信的时候我也不是很确定，心里一直打鼓。好在最后做出来了，很有成就感！所以今天的代码案例是我把我之前在公司写的项目代码简化之后分享给大家的。虽然结构有点恶心">
-<meta name="twitter:image" content="/images/posts/scm-practice-IOT-ESP8266/01-outline.png">
+<meta name="twitter:image" content="/images/posts/scm-practice-IOT-ESP8266/01-article-outline.png">
 
 
 
@@ -458,7 +458,7 @@
       
 
       
-        <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-IOT-ESP8266/01-outline.png" alt="文章框架"></p>
+        <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-IOT-ESP8266/01-article-outline.png" alt="文章框架"></p>
 <hr>
 <hr>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>扯单一周目BOSS出现！请速速讨伐！<br>ESP8266是我第一个，也是唯一一个接触过的无线网络模块，我非常喜欢！大部分网上的教程都是ARM架构单片机配用ESP8266。我比较抠门，给大家上51版的。<br>我记得当时和老板承诺可以做成无线通信的时候我也不是很确定，心里一直打鼓。好在最后做出来了，很有成就感！所以今天的代码案例是我把我之前在公司写的项目代码简化之后分享给大家的。虽然结构有点恶心，但应该还是入得了眼的。<br>如果有没看懂的地方，大家评论区告诉我。</p>
@@ -588,7 +588,7 @@
 <p>为什么叫反接，我一般管RXD对TXD叫正接。嗯…<br><img src="/images/posts/scm-practice-IOT-ESP8266/08-wiring-diagram.png" alt="接线图"><br>强势秀一波画工！<br>我觉得应该可以看得懂吧，ESP8266的引脚说明请看前面的引脚图。看<strong>红色号码</strong>对应接线，其中4、5、6号引脚不用。</p>
 </li>
 </ul>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/09-hardware-photo.png" alt="实物图"><br>这个图就很难看出线是怎么连的了，所以你要忍受我丑陋的画工。</p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/09-esp8266-wiring-photo.png" alt="实物图"><br>这个图就很难看出线是怎么连的了，所以你要忍受我丑陋的画工。</p>
 <ul>
 <li><strong>接入网络</strong><br>打开串口调试助手，调好参数<br><img src="/images/posts/scm-practice-IOT-ESP8266/10-serial-assistant-settings.png" alt="串口调试助手，设置参数"><br>其中串口号你连的哪个串口就设置哪个串口号，我是连的COM3。<br>另一个要注意的就是波特率要115200（ESP-01的默认波特率，也可以统一改为9600）。<br>打开串口后，给开发板上电。你的串口调试助手会有信息出来（文本显示，不要十六进制显示）。</li>
 </ul>
@@ -673,8 +673,8 @@
 <hr>
 <h2 id="效果"><a href="#效果" class="headerlink" title="效果"></a>效果</h2><p>开始前请确定在同一个网络下，并且服务端已开启。</p>
 <p><img src="/images/posts/scm-practice-IOT-ESP8266/15-initialization-animation.gif" alt="初始化效果"><br>我只是把单片机连到移动电源上了。</p>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/16-server.png" alt="服务端"><br>为了能让1602第一行显示<code>Hello</code>，第二行显示<code>World</code>，中间可以留了11个空格。</p>
-<p><img src="/images/posts/scm-practice-IOT-ESP8266/17-client.png" alt="客户端"></p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/16-network-assistant-server.png" alt="服务端"><br>为了能让1602第一行显示<code>Hello</code>，第二行显示<code>World</code>，中间可以留了11个空格。</p>
+<p><img src="/images/posts/scm-practice-IOT-ESP8266/17-lcd-hello-world.png" alt="客户端"></p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>猴！到这里这个程序就算完成了。这个比那些用手机控制开关灯要复杂一些。所以你只要掌握了这个例子，那些都不在话下了。<br>扯单一周目BOSS正式刷完，这个系列的文章将会暂告一段落，因为接下来笔者又要去考试了，还有什么噼里啪啦科三学车，烦。消失一小阵子后我会再次诈尸的！</p>
 <p>恭喜你获得一周目BOSS神装：物联网神技！</p>

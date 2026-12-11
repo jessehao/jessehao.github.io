@@ -137,7 +137,7 @@
 <meta property="og:image" content="/images/posts/scm-practice-proteus-keil-firstLED/31-right-click-mcu.png">
 <meta property="og:image" content="/images/posts/scm-practice-proteus-keil-firstLED/32-component-edit-dialog.png">
 <meta property="og:image" content="/images/posts/scm-practice-proteus-keil-firstLED/33-play-button.png">
-<meta property="og:image" content="/images/posts/scm-practice-proteus-keil-firstLED/34-simulation-result.png">
+<meta property="og:image" content="/images/posts/scm-practice-proteus-keil-firstLED/34-yellow-led-lit.png">
 <meta property="og:updated_time" content="2019-03-01T06:08:57.826Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="51单片机实战：Proteus、Keil入门及点亮一个虚拟LED">
@@ -517,7 +517,7 @@
 <h4 id="编译"><a href="#编译" class="headerlink" title="编译"></a>编译</h4><p>设置好目标生成选项后，点击左上方的<code>Build</code>（如图按钮）。<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/29-build-button.png" alt><br>下方会输出编译信息<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/30-build-output.png" alt="编译输出信息"><br>我们可以从中看到：内部数据<code>data</code>、外部数据<code>xdata</code>、代码量<code>code</code>、编译错误和警告<code>0 Error(s), 0Warning(s)</code>还有编译时间<code>Build Time Elapsed:  00:00:01</code>的信息。<br>总的来说，只要<code>0 Error(s)</code>，就说明编译通过了。</p>
 <h4 id="导入Proteus中的单片机"><a href="#导入Proteus中的单片机" class="headerlink" title="导入Proteus中的单片机"></a>导入Proteus中的单片机</h4><p>生成好的Hex文件在Keil项目目录下的<code>Objects</code>文件夹中。<br>回到Proteus中，右击at89c52(或双击)唤出设置页。<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/31-right-click-mcu.png" alt><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/32-component-edit-dialog.png" alt="元件编辑页"></p>
 <p>点击<code>Program File</code>右侧的浏览按钮，选择刚才编译出来的Hex文件，然后点击<code>确定</code>。</p>
-<h4 id="看看效果"><a href="#看看效果" class="headerlink" title="看看效果"></a>看看效果</h4><p>点击Proteus左下角的‘播放’按钮<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/33-play-button.png" alt="播放按钮"><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/34-simulation-result.png" alt="效果"><br>可以看到，小黄灯被我们点亮了。<br><strong>MISSION COMPLETE!</strong></p>
+<h4 id="看看效果"><a href="#看看效果" class="headerlink" title="看看效果"></a>看看效果</h4><p>点击Proteus左下角的‘播放’按钮<br><img src="/images/posts/scm-practice-proteus-keil-firstLED/33-play-button.png" alt="播放按钮"><br><img src="/images/posts/scm-practice-proteus-keil-firstLED/34-yellow-led-lit.png" alt="效果"><br>可以看到，小黄灯被我们点亮了。<br><strong>MISSION COMPLETE!</strong></p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>我们从一开始的Proteus建项、画电路，到Keil的建项、编码，再到最后的Keil编译、Proteus模拟。<br>这就是模拟电路的单片机开发的一个完整过程了。嗯，看完这篇文章后你也一定也按捺不住要干个痛了吧！那就赶紧去爽♂爽的实践一番吧。</p>
 
