@@ -104,12 +104,12 @@
 <meta property="og:site_name" content="Zeriodical">
 <meta property="og:description" content="前言读到这篇，你最好已经有了一些基础知识和单片机入门编程能力，接下来聊聊中断（Interrupt）。用程序员的角度说，单片机的中断机制有点像面向对象中的事件，只不过单片机中的这些“事件”是由其他的部件引发。  什么是中断简而言之，就是打断处理器且让其处理那个打断它的事件。就好像你在玩电脑，然后家里的暖壶响了，这时你会放下眼前的事，去厨房关火。水开了、壶响了就是中断的触发，关掉煤气灶就是中断要处理时">
 <meta property="og:locale" content="Zh-cn">
-<meta property="og:image" content="/images/jianshu/1704151-f071137ff77f6c8d.png">
+<meta property="og:image" content="/images/posts/scm-develop-interrupt/01-interrupt-flow.png">
 <meta property="og:updated_time" content="2019-03-01T06:59:42.346Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="扯会儿单片机开发：中断">
 <meta name="twitter:description" content="前言读到这篇，你最好已经有了一些基础知识和单片机入门编程能力，接下来聊聊中断（Interrupt）。用程序员的角度说，单片机的中断机制有点像面向对象中的事件，只不过单片机中的这些“事件”是由其他的部件引发。  什么是中断简而言之，就是打断处理器且让其处理那个打断它的事件。就好像你在玩电脑，然后家里的暖壶响了，这时你会放下眼前的事，去厨房关火。水开了、壶响了就是中断的触发，关掉煤气灶就是中断要处理时">
-<meta name="twitter:image" content="/images/jianshu/1704151-f071137ff77f6c8d.png">
+<meta name="twitter:image" content="/images/posts/scm-develop-interrupt/01-interrupt-flow.png">
 
 
 
@@ -449,7 +449,7 @@
 </blockquote>
 <p>从上述引段中可以看出，操作系统中的中断机制引入的初衷就是为了提高多道程序设计的资源利用率的。</p>
 <h4 id="单片机中断"><a href="#单片机中断" class="headerlink" title="单片机中断"></a>单片机中断</h4><p>在单片机中，换汤不换药，也主要是为了处理发生的中断事件而设定的</p>
-<p><img src="/images/jianshu/1704151-f071137ff77f6c8d.png" alt><br>单片机开始运行后，会开始执行主程序中的代码，当遇到中断时，单片机就会暂停读取主程序代码，转而读取中断代码，当执行完中断代码后，继续手下的主程序代码。<br>大部分单片机并没有操作系统，比如笔者最近把玩的51系列。所以也谈不上他们会有多道程序设计，更不用说进程那些概念。因为单片机的大部分用途都是只运行单一一个程序就够了。</p>
+<p><img src="/images/posts/scm-develop-interrupt/01-interrupt-flow.png" alt><br>单片机开始运行后，会开始执行主程序中的代码，当遇到中断时，单片机就会暂停读取主程序代码，转而读取中断代码，当执行完中断代码后，继续手下的主程序代码。<br>大部分单片机并没有操作系统，比如笔者最近把玩的51系列。所以也谈不上他们会有多道程序设计，更不用说进程那些概念。因为单片机的大部分用途都是只运行单一一个程序就够了。</p>
 <hr>
 <h2 id="52单片机"><a href="#52单片机" class="headerlink" title="52单片机"></a>52单片机</h2><p>说回到52单片机，也就是stc89c52或at89c52之类的。</p>
 <h4 id="类别"><a href="#类别" class="headerlink" title="类别"></a>类别</h4><p>它有三种中断类型</p>

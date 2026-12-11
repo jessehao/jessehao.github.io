@@ -104,15 +104,15 @@
 <meta property="og:site_name" content="Zeriodical">
 <meta property="og:description" content="文章框架   前言好吧，最终我还是决定把LCD和串口通信分开写。 首先祝各位新春快乐，鸡年大吉。上班的事业有成，上学的天天向上。过大年呢，还真没啥心情码字。 借着爆竹声咱扯会儿LCD（液晶显示器，Liquid Crystal Display）。今天要实战的这款俗称为LCD1602，尤其注意这个1602，他说明了这款显示器的显示能力：每行16个字符，共2行，乃字符显示器（仅ASCII）。  参数">
 <meta property="og:locale" content="Zh-cn">
-<meta property="og:image" content="/images/jianshu/1704151-68f770d416d00fe6.png">
-<meta property="og:image" content="/images/jianshu/1704151-a6258ebf752d74a9.png">
-<meta property="og:image" content="/images/jianshu/1704151-44fcaae3443786b9.gif">
-<meta property="og:image" content="/images/jianshu/1704151-9c5ef01c212ce47b.gif">
+<meta property="og:image" content="/images/posts/scm-practice-LCD1602/01-outline.jpg">
+<meta property="og:image" content="/images/posts/scm-practice-LCD1602/02-circuit.png">
+<meta property="og:image" content="/images/posts/scm-practice-LCD1602/03-in-bounds-display.gif">
+<meta property="og:image" content="/images/posts/scm-practice-LCD1602/04-out-of-bounds-display.gif">
 <meta property="og:updated_time" content="2019-03-01T07:20:32.630Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="51单片机实战：液晶显示器のLCD1602">
 <meta name="twitter:description" content="文章框架   前言好吧，最终我还是决定把LCD和串口通信分开写。 首先祝各位新春快乐，鸡年大吉。上班的事业有成，上学的天天向上。过大年呢，还真没啥心情码字。 借着爆竹声咱扯会儿LCD（液晶显示器，Liquid Crystal Display）。今天要实战的这款俗称为LCD1602，尤其注意这个1602，他说明了这款显示器的显示能力：每行16个字符，共2行，乃字符显示器（仅ASCII）。  参数">
-<meta name="twitter:image" content="/images/jianshu/1704151-68f770d416d00fe6.png">
+<meta name="twitter:image" content="/images/posts/scm-practice-LCD1602/01-outline.jpg">
 
 
 
@@ -444,7 +444,7 @@
       
 
       
-        <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/jianshu/1704151-68f770d416d00fe6.png" alt="文章框架"></p>
+        <h2 id="文章框架"><a href="#文章框架" class="headerlink" title="文章框架"></a>文章框架</h2><p><img src="/images/posts/scm-practice-LCD1602/01-outline.jpg" alt="文章框架"></p>
 <hr>
 <hr>
 <h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>好吧，最终我还是决定把LCD和串口通信分开写。</p>
@@ -641,7 +641,7 @@
 <h2 id="实例"><a href="#实例" class="headerlink" title="实例"></a>实例</h2><h4 id="界内显示"><a href="#界内显示" class="headerlink" title="界内显示"></a>界内显示</h4><ul>
 <li><strong>电路</strong></li>
 </ul>
-<p><img src="/images/jianshu/1704151-a6258ebf752d74a9.png" alt="电路"></p>
+<p><img src="/images/posts/scm-practice-LCD1602/02-circuit.png" alt="电路"></p>
 <p>在Proteus里，1602就是<code>LM016L</code>，除了没有背光灯电源外用法一致(<code>VEE</code>是对比度调节，本例不用)。<br><code>RP1</code>为上拉电阻，用于提高电压。由于这款单片机的P0引脚组的电压低于5V，所以需要上拉至5V，达到TTL的标准。<br>那个圆形的刻着<code>Volts</code>字样的东西是电压表，连接两个没被上拉电压的P0引脚，具体数值看后面的演示图。</p>
 <ul>
 <li><strong>代码</strong></li>
@@ -651,7 +651,7 @@
 <ul>
 <li><strong>效果</strong></li>
 </ul>
-<p><img src="/images/jianshu/1704151-44fcaae3443786b9.gif" alt="GIF.gif"></p>
+<p><img src="/images/posts/scm-practice-LCD1602/03-in-bounds-display.gif" alt="GIF.gif"></p>
 <h4 id="越界显示"><a href="#越界显示" class="headerlink" title="越界显示"></a>越界显示</h4><p>本例用于显示字符数超过16个的情况。<br><strong>代码改动</strong></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">uchar code fst[] = <span class="string">"1234567890ABCDEF"</span>;  <span class="comment">//第一行要显示的数据数组</span></span><br><span class="line">uchar code sec[] = <span class="string">"1234567890ABCDEFGHIJK"</span>;  <span class="comment">//第二行要显示的数据数组</span></span><br></pre></td></tr></table></figure>
 <ul>
@@ -662,7 +662,7 @@
 <li><strong>主函数</strong></li>
 </ul>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">main</span><span class="params">()</span></span>&#123;</span><br><span class="line">	init();</span><br><span class="line">	writeCmd(FIRST_ROW);  <span class="comment">//发送命令：开始从第一行写入</span></span><br><span class="line">	<span class="keyword">for</span>(num=<span class="number">0</span>;num&lt;=<span class="number">16</span>;num++)&#123;</span><br><span class="line">		writeDat(fst[num]);</span><br><span class="line">	&#125;</span><br><span class="line">	writeCmd(SECOND_ROW);  <span class="comment">//发送命令：开始从第二行写入</span></span><br><span class="line">	<span class="keyword">for</span>(num=<span class="number">0</span>;num&lt;=<span class="number">20</span>;num++)&#123;</span><br><span class="line">		writeDat(sec[num]);</span><br><span class="line">	&#125;</span><br><span class="line">	<span class="keyword">while</span>(<span class="number">1</span>)&#123;</span><br><span class="line">        <span class="comment">//向左移动三次，每次间隔500ms</span></span><br><span class="line">		<span class="keyword">for</span>(num=<span class="number">0</span>;num&lt;=<span class="number">3</span>;num++) &#123;</span><br><span class="line">			writeCmd(ALL_MOVE_LEFT);  <span class="comment">//发送命令：整屏左移</span></span><br><span class="line">			delay(<span class="number">500</span>);</span><br><span class="line">		&#125;</span><br><span class="line">		delay(<span class="number">1000</span>);  <span class="comment">//暂停大约1s</span></span><br><span class="line">        <span class="comment">//向右移动三次，每次间隔500ms</span></span><br><span class="line">		<span class="keyword">for</span>(num=<span class="number">0</span>;num&lt;=<span class="number">3</span>;num++) &#123;</span><br><span class="line">			writeCmd(ALL_MOVE_RIGHT);  <span class="comment">//发送命令：整屏右移</span></span><br><span class="line">			delay(<span class="number">500</span>);</span><br><span class="line">		&#125;</span><br><span class="line">		delay(<span class="number">3000</span>);  <span class="comment">//暂停大约3s后开始下一轮</span></span><br><span class="line">	&#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><strong>效果</strong><br><img src="/images/jianshu/1704151-9c5ef01c212ce47b.gif" alt="效果"><br>移屏只移3个字符距离，所以并没有把第二行的<code>K</code>显示出来。</p>
+<p><strong>效果</strong><br><img src="/images/posts/scm-practice-LCD1602/04-out-of-bounds-display.gif" alt="效果"><br>移屏只移3个字符距离，所以并没有把第二行的<code>K</code>显示出来。</p>
 <hr>
 <h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>这次单讲LCD的入门应用，送给不爱看春晚的你。前两天搞定了科二考试，年后准备科三了。《扯单》系列的一周目大概还差两三篇就完结了，下集预告：串口应用。好了，看完文章实践实践后就该打麻将打麻将，该放炮仗放炮仗吧！总之大家吃好玩好。</p>
 
