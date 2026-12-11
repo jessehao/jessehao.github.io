@@ -1,0 +1,2 @@
+images/jianshu/** filter=lfs diff=lfs merge=lfs -text
+images/posts/** filter=lfs diff=lfs merge=lfs -text
